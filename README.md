@@ -75,11 +75,11 @@ RL 后训练是当前最吃 Infra 的场景：Rollout 要推理、训练要反�
 | --- | --- | --- | --- |
 | [verl-project/verl](https://github.com/verl-project/verl) | 24k | Python | HybridFlow：灵活高效的 RL 后训练框架，工业界使用广泛 |
 | [THUDM/slime](https://github.com/THUDM/slime) | 9k | Python | 面向 RL Scaling 的 LLM 训练框架 |
-| [inclusionAI/AReaL](https://github.com/inclusionAI/AReaL) | 6k | Python | 面向 LLM Agent 应用的 RL 框架，强调简单灵活 |
+| [areal-project/AReaL](https://github.com/areal-project/AReaL) | 6k | Python | 面向 LLM Agent 应用的 RL 框架，强调简单灵活 |
 | [OpenRLHF/OpenRLHF](https://github.com/OpenRLHF/OpenRLHF) | 10k | Python | 基于 Ray 的 Agentic RL 框架，支持 PPO / DAPO / REINFORCE++ 等 |
 | [huggingface/trl](https://github.com/huggingface/trl) | 20k | Python | Transformers 生态的 RL 训练库，适合快速上手算法侧 |
 | [NVIDIA/Megatron-LM](https://github.com/NVIDIA/Megatron-LM) | 19k | Python | 大规模 Transformer 训练，并行策略（TP / PP / DP / CP）的教科书实现 |
-| [microsoft/DeepSpeed](https://github.com/microsoft/DeepSpeed) | 43k | Python | 分布式训练与推理优化库，ZeRO 显存优化出自这里 |
+| [deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed) | 43k | Python | 分布式训练与推理优化库，ZeRO 显存优化出自这里 |
 | [pytorch/torchtitan](https://github.com/pytorch/torchtitan) | 6k | Python | PyTorch 原生的生成式 AI 训练平台，代码相对简洁 |
 | [NVIDIA/nccl](https://github.com/NVIDIA/nccl) | 5k | C++ | 多 GPU 集合通信原语，分布式训练的通信底座 |
 
@@ -105,7 +105,7 @@ RL 后训练是当前最吃 Infra 的场景：Rollout 要推理、训练要反�
 | [kuberay-project/kuberay](https://github.com/kuberay-project/kuberay) | 2.8k | Go | 在 K8s 上运行 Ray 应用的工具集 |
 | [containerd/containerd](https://github.com/containerd/containerd) | 21k | Go | 容器运行时事实标准，CRI 实现 |
 | [dragonflyoss/nydus](https://github.com/dragonflyoss/nydus) | 1.7k | Rust | 按需加载的镜像文件系统框架，冷启动加速 |
-| [dragonflyoss/Dragonfly2](https://github.com/dragonflyoss/Dragonfly2) | 3.4k | Go | P2P 数据分发与镜像加速 |
+| [dragonflyoss/dragonfly](https://github.com/dragonflyoss/dragonfly) | 3.4k | Go | P2P 数据分发与镜像加速 |
 
 **建议读法**：先读 Kubernetes Scheduler Framework 的扩展点设计，再看 Volcano 的 Gang 调度与 Kueue 的配额模型——这两条路线分别代表「怎么排」和「怎么限额」。容器冷启动方向从 nydus 入手，它把镜像分层加载讲得很清楚。
 
